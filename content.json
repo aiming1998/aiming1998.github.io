@@ -29,8 +29,8 @@
       "zh": "具身智能全栈算法研发，从数据与模型训练到工程部署。"
     },
     "bio": {
-      "en": "My current focus is full-stack algorithm research and development for embodied AI, spanning data, foundation-model pretraining, reinforcement learning, and deployment. I have seven years of experience developing autonomous-driving algorithms, spanning perception and prediction and the full workflow from data and model training to deployment. I am now a Data Lead and Algorithm Expert at PokeBot, contributing to RoboAPI development and leading data work and embodied foundation-model pretraining in collaboration with Huazhe Xu.\n\nDuring my internship at TuSimple, I collaborated with Lue Fan, Feng Wang, and Naiyan Wang on 3D perception research and co-authored CTRL (ICCV 2023 Oral). CTRL achieved SOTA on both the Waymo Open Dataset 3D Detection and 3D Tracking leaderboards in the 2023 paper’s offline evaluation, providing a high-accuracy approach to industrial 3D object auto-labeling.\n\nAt Horizon Robotics, I collaborated with Xuewu Lin and Zhizhong Su on algorithm research and development across stereo vision, occupancy-based generic obstacle detection, automated depth ground-truth annotation, closed-loop training, world models, and end-to-end model training. My work connected research with engineering implementation and supported production programs.\n\nAt LimX Dynamics, I worked closely with Huachen and was responsible for the full training pipeline for embodied AI models, including data engineering, VLA training, reward model training, offline reinforcement learning, and online reinforcement learning. I reproduced DYNA-1’s core techniques and open-sourced the implementation through FluxVLA as part of ARM, on which I am first author. On towel folding, it achieved faster folding than the demonstrations in DYNA-1’s public videos.\n\nMy work connects algorithm research, data, model training, and deployment to build reliable intelligent systems. If my work interests you, I welcome conversations about research, technical collaboration, and career opportunities.",
-      "zh": "我目前专注于具身智能全栈算法研发，覆盖数据、具身大模型预训练、强化学习与工程部署。我拥有 7 年自动驾驶算法研发经验，覆盖感知与预测，并积累了从数据、模型训练到工程部署的完整研发经验。目前，我在破壳机器人担任数据负责人和算法专家，参与 RoboAPI 研发，负责数据与具身大模型预训练工作，并与许华哲共同开展研发。\n\n在图森未来实习期间，我与范略、王峰、王乃岩合作开展三维感知研究，参与完成 CTRL（ICCV 2023 Oral）。该工作在 2023 年论文报告的 Waymo Open Dataset 3D 检测与跟踪离线评测中取得双任务 SOTA，为工业级三维目标自动化标注提供高精度算法方案。\n\n在地平线期间，我与林学武、苏治中合作，围绕双目视觉、Occupancy 通用障碍物检测、深度真值自动化标注、闭环训练、世界模型（World Model）及端到端模型训练等方向开展算法研发，推动相关成果的工程化落地，支持量产项目推进。\n\n在逐际动力期间，我与 Huachen 紧密合作，负责具身模型全链路训练，涵盖数据工程、VLA 训练、奖励模型（Reward Model）训练、离线强化学习（Offline RL）与在线强化学习（Online RL）。我复现了 DYNA-1 的核心技术，形成了以我为第一作者的 ARM 工作，并通过 FluxVLA 开源相关实现。在叠毛巾任务中，折叠速度超过 DYNA-1 公开视频中的演示表现。\n\n我的工作贯通算法研究、数据、模型训练与工程部署，关注如何构建可靠、可落地的智能系统。如果你对我的工作感兴趣，欢迎交流研究、技术合作与职业机会。"
+      "en": "My current focus is full-stack algorithm research and development for embodied AI, spanning data, foundation-model pretraining, reinforcement learning, and deployment. I have seven years of experience developing autonomous-driving algorithms, spanning perception and prediction and the full workflow from data and model training to deployment. I am now a Data Lead and Algorithm Expert at PokeBot, contributing to RoboAPI development and leading data work and embodied foundation-model pretraining in collaboration with Huazhe Xu.\n\nDuring my internship at TuSimple, I collaborated with Lue Fan, Feng Wang, and Naiyan Wang on 3D perception research and co-authored CTRL (ICCV 2023 Oral). I also contributed to an end-to-end closed-loop simulation project for autonomous driving. CTRL achieved SOTA on both the Waymo Open Dataset 3D Detection and 3D Tracking leaderboards in the 2023 paper’s offline evaluation, providing a high-accuracy approach to industrial 3D object auto-labeling.\n\nAt Horizon Robotics, I collaborated with Xuewu Lin on occupancy-based closed-loop simulation training for HSD and on algorithm development across stereo vision, occupancy-based generic obstacle detection, automated depth ground-truth annotation, world models, and end-to-end model training. My work connected research with engineering implementation and supported production programs.\n\nAt LimX Dynamics, I worked closely with Huachen and was responsible for the full training pipeline for embodied AI models, including data engineering, VLA training, reward model training, offline reinforcement learning, and online reinforcement learning. I reproduced DYNA-1’s core techniques and open-sourced the implementation through FluxVLA as part of ARM, on which I am first author. On towel folding, it achieved faster folding than the demonstrations in DYNA-1’s public videos.\n\nMy work connects algorithm research, data, model training, and deployment to build reliable intelligent systems. If my work interests you, I welcome conversations about research, technical collaboration, and career opportunities.",
+      "zh": "我目前专注于具身智能全栈算法研发，覆盖数据、具身大模型预训练、强化学习与工程部署。我拥有 7 年自动驾驶算法研发经验，覆盖感知与预测，并积累了从数据、模型训练到工程部署的完整研发经验。目前，我在破壳机器人担任数据负责人和算法专家，参与 RoboAPI 研发，负责数据与具身大模型预训练工作，并与许华哲共同开展研发。\n\n在图森未来实习期间，我与范略、王峰、王乃岩合作开展三维感知研究，参与完成 CTRL（ICCV 2023 Oral），并参与了自动驾驶端到端闭环仿真项目。CTRL在 2023 年论文报告的 Waymo Open Dataset 3D 检测与跟踪离线评测中取得双任务 SOTA，为工业级三维目标自动化标注提供高精度算法方案。\n\n在地平线期间，我与林学武合作，参与 HSD 的 Occupancy 闭环仿真训练技术研发，并围绕双目视觉、Occupancy 通用障碍物检测、深度真值自动化标注、世界模型（World Model）及端到端模型训练等方向开展算法研发，推动相关成果的工程化落地，支持量产项目推进。\n\n在逐际动力期间，我与 Huachen 紧密合作，负责具身模型全链路训练，涵盖数据工程、VLA 训练、奖励模型（Reward Model）训练、离线强化学习（Offline RL）与在线强化学习（Online RL）。我复现了 DYNA-1 的核心技术，形成了以我为第一作者的 ARM 工作，并通过 FluxVLA 开源相关实现。在叠毛巾任务中，折叠速度超过 DYNA-1 公开视频中的演示表现。\n\n我的工作贯通算法研究、数据、模型训练与工程部署，关注如何构建可靠、可落地的智能系统。如果你对我的工作感兴趣，欢迎交流研究、技术合作与职业机会。"
     },
     "bio_links": [
       {
@@ -59,10 +59,6 @@
       {
         "label": {"en": "Xuewu Lin", "zh": "林学武"},
         "url": "https://scholar.google.com/citations?user=pfXQwcQAAAAJ&hl=zh-CN"
-      },
-      {
-        "label": {"en": "Zhizhong Su", "zh": "苏治中"},
-        "url": "https://scholar.google.com/citations?user=HQfc8TEAAAAJ&hl=zh-CN"
       },
       {
         "label": "CTRL",
@@ -366,6 +362,36 @@
           "url": "https://openaccess.thecvf.com/content/ICCV2023/supplemental/Fan_Once_Detected_Never_ICCV_2023_supplemental.pdf"
         }
       ]
+    },
+    {
+      "id": "tusimple-closed-loop",
+      "kind": {
+        "en": "Industry project",
+        "zh": "产业项目"
+      },
+      "title": {
+        "en": "TuSimple · End-to-End Closed-Loop Simulation",
+        "zh": "图森未来 · 端到端闭环仿真"
+      },
+      "summary": {
+        "en": "Closed-loop simulation for end-to-end autonomous driving.",
+        "zh": "面向端到端自动驾驶的闭环仿真项目。"
+      },
+      "contribution": {
+        "en": "Contributed to the project during my internship at TuSimple.",
+        "zh": "在图森未来实习期间参与该项目。"
+      },
+      "result": {
+        "en": "TuSimple published a prototype of its next-generation realistic simulation system. The preview is from the demo in the linked announcement.",
+        "zh": "图森未来发布了下一代真实感仿真系统原型，配图取自下方报道的演示视频封面。"
+      },
+      "image": "assets/tusimple-closed-loop.jpg",
+      "links": [
+        {
+          "label": {"en": "Read the project article", "zh": "查看项目报道"},
+          "url": "https://mp.weixin.qq.com/s/0lI0NrrpTINJ_vo4NFd1_Q"
+        }
+      ]
     }
   ],
   "software": [
@@ -498,17 +524,13 @@
         "zh": "自动驾驶算法研究员"
       },
       "description": {
-        "en": "Collaborated with Xuewu Lin and Zhizhong Su on algorithm research and development across stereo vision, occupancy-based generic obstacle detection, automated depth ground-truth annotation, closed-loop training, world models, and end-to-end model training. My work connected research with engineering implementation and supported production programs. Mentored by Xuewu Lin.",
-        "zh": "与林学武、苏治中合作，围绕双目视觉、Occupancy 通用障碍物检测、深度真值自动化标注、闭环训练、世界模型（World Model）及端到端模型训练等方向开展算法研发，推动相关成果的工程化落地，支持量产项目推进。 mentor 为林学武。"
+        "en": "Collaborated with Xuewu Lin on occupancy-based closed-loop simulation training for HSD and on algorithm development across stereo vision, occupancy-based generic obstacle detection, automated depth ground-truth annotation, world models, and end-to-end model training. My work connected research with engineering implementation and supported production programs.",
+        "zh": "与林学武合作，参与 HSD 的 Occupancy 闭环仿真训练技术研发，并围绕双目视觉、Occupancy 通用障碍物检测、深度真值自动化标注、世界模型（World Model）及端到端模型训练等方向开展算法研发，推动相关成果的工程化落地，支持量产项目推进。"
       },
       "description_links": [
         {
           "label": {"en": "Xuewu Lin", "zh": "林学武"},
           "url": "https://scholar.google.com/citations?user=pfXQwcQAAAAJ&hl=zh-CN"
-        },
-        {
-          "label": {"en": "Zhizhong Su", "zh": "苏治中"},
-          "url": "https://scholar.google.com/citations?user=HQfc8TEAAAAJ&hl=zh-CN"
         }
       ],
       "logo": "assets/horizon.png",
@@ -529,8 +551,8 @@
         "zh": "自动驾驶算法研究"
       },
       "description": {
-        "en": "Collaborated with Lue Fan, Feng Wang, and Naiyan Wang on 3D perception research, co-authoring CTRL (ICCV 2023 Oral). CTRL achieved SOTA on both the Waymo Open Dataset 3D Detection and 3D Tracking leaderboards in the 2023 paper’s offline evaluation, providing a high-accuracy approach to industrial 3D object auto-labeling.\n\nDuring my internship, I received guidance from Yan Yan, Feng Wang, and Naiyan Wang.",
-        "zh": "与范略、王峰、王乃岩合作开展三维感知研究，参与完成 CTRL（ICCV 2023 Oral）。该工作在 2023 年论文报告的 Waymo Open Dataset 3D 检测与跟踪离线评测中取得双任务 SOTA，为工业级三维目标自动化标注提供高精度算法方案。\n\n在实习期间，曾受到闫岩、王峰、王乃岩的指导。"
+        "en": "Collaborated with Lue Fan, Feng Wang, and Naiyan Wang on 3D perception research, co-authoring CTRL (ICCV 2023 Oral). CTRL achieved SOTA on both the Waymo Open Dataset 3D Detection and 3D Tracking leaderboards in the 2023 paper’s offline evaluation, providing a high-accuracy approach to industrial 3D object auto-labeling.\n\nI also contributed to an end-to-end closed-loop simulation project for autonomous driving (project article).\n\nDuring my internship, I received guidance from Yan Yan, Feng Wang, and Naiyan Wang.",
+        "zh": "与范略、王峰、王乃岩合作开展三维感知研究，参与完成 CTRL（ICCV 2023 Oral）。该工作在 2023 年论文报告的 Waymo Open Dataset 3D 检测与跟踪离线评测中取得双任务 SOTA，为工业级三维目标自动化标注提供高精度算法方案。\n\n此外，我还参与了自动驾驶端到端闭环仿真项目（项目报道）。\n\n在实习期间，曾受到闫岩、王峰、王乃岩的指导。"
       },
       "description_links": [
         {
@@ -552,6 +574,10 @@
         {
           "label": "CTRL",
           "url": "https://arxiv.org/abs/2304.12315"
+        },
+        {
+          "label": {"en": "project article", "zh": "项目报道"},
+          "url": "https://mp.weixin.qq.com/s/0lI0NrrpTINJ_vo4NFd1_Q"
         }
       ],
       "logo": "assets/tusimple.jpg"
