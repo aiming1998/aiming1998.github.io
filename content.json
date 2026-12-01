@@ -1,6 +1,6 @@
 {
   "publish_ready": true,
-  "updated": "2026-11-19",
+  "updated": "2026-12-01",
   "site_url": "https://aiming1998.github.io/",
   "page_title": {
     "en": "Yiming Mao (Aiming) — Full-Stack Embodied AI",
@@ -8,7 +8,7 @@
   },
   "meta_description": {
     "en": "Yiming Mao (Aiming, 毛一鸣) focuses on full-stack embodied AI: data, model pretraining, reinforcement learning and deployment. Work includes ARM and CTRL (ICCV 2023 Oral).",
-    "zh": "毛一鸣 Yiming Mao（英文名 Aiming），破壳机器人的数据负责人和算法专家，专注具身智能全栈算法研发，覆盖数据、大模型预训练、强化学习与工程部署。代表工作包括 ARM、CTRL（ICCV 2023 Oral）及 RoboAPI。"
+    "zh": "毛一鸣 Yiming Mao（英文名 Aiming），破壳机器人研发三部算法负责人，专注具身智能全栈算法研发，覆盖数据、大模型预训练、强化学习与工程部署。代表工作包括 ARM、CTRL（ICCV 2023 Oral）及 RoboAPI。"
   },
   "profile": {
     "name": {
@@ -21,16 +21,16 @@
     },
     "aliases": ["毛一鸣", "Aiming"],
     "role": {
-      "en": "Data Lead & Algorithm Expert · Pokebot",
-      "zh": "破壳 Pokebot · 数据负责人 / 算法专家"
+      "en": "Algorithm Lead, R&D Department III · PokeBot",
+      "zh": "破壳机器人 · 研发三部算法负责人"
     },
     "intro": {
       "en": "Full-stack algorithm development for embodied AI.",
       "zh": "具身智能全栈算法研发，从数据与模型训练到工程部署。"
     },
     "bio": {
-      "en": "My current focus is full-stack algorithm research and development for embodied AI, spanning data, foundation-model pretraining, reinforcement learning, and deployment. I have seven years of experience developing autonomous-driving algorithms, spanning perception and prediction and the full workflow from data and model training to deployment. I am now a Data Lead and Algorithm Expert at PokeBot, contributing to RoboAPI development and leading data work and embodied foundation-model pretraining in collaboration with Huazhe Xu.\n\nDuring my internship at TuSimple, I collaborated with Lue Fan, Feng Wang, and Naiyan Wang on 3D perception research and co-authored CTRL (ICCV 2023 Oral). I also contributed to an end-to-end closed-loop simulation project for autonomous driving. CTRL achieved SOTA on both the Waymo Open Dataset 3D Detection and 3D Tracking leaderboards in the 2023 paper’s offline evaluation, providing a high-accuracy approach to industrial 3D object auto-labeling.\n\nAt Horizon Robotics, I collaborated with Xuewu Lin on occupancy-based closed-loop simulation training for HSD and on algorithm development across stereo vision, occupancy-based generic obstacle detection, automated depth ground-truth annotation, world models, and end-to-end model training. My work connected research with engineering implementation and supported production programs.\n\nAt LimX Dynamics, I worked closely with Huachen and was responsible for the full training pipeline for embodied AI models, including data engineering, VLA training, reward model training, offline reinforcement learning, and online reinforcement learning. I reproduced DYNA-1’s core techniques and open-sourced the implementation through FluxVLA as part of ARM, on which I am first author. On towel folding, it achieved faster folding than the demonstrations in DYNA-1’s public videos.\n\nMy work connects algorithm research, data, model training, and deployment to build reliable intelligent systems. If my work interests you, I welcome conversations about research, technical collaboration, and career opportunities.",
-      "zh": "我目前专注于具身智能全栈算法研发，覆盖数据、具身大模型预训练、强化学习与工程部署。我拥有 7 年自动驾驶算法研发经验，覆盖感知与预测，并积累了从数据、模型训练到工程部署的完整研发经验。目前，我在破壳机器人担任数据负责人和算法专家，参与 RoboAPI 研发，负责数据与具身大模型预训练工作，并与许华哲共同开展研发。\n\n在图森未来实习期间，我与范略、王峰、王乃岩合作开展三维感知研究，参与完成 CTRL（ICCV 2023 Oral），并参与了自动驾驶端到端闭环仿真项目。CTRL在 2023 年论文报告的 Waymo Open Dataset 3D 检测与跟踪离线评测中取得双任务 SOTA，为工业级三维目标自动化标注提供高精度算法方案。\n\n在地平线期间，我与林学武合作，参与 HSD 的 Occupancy 闭环仿真训练技术研发，并围绕双目视觉、Occupancy 通用障碍物检测、深度真值自动化标注、世界模型（World Model）及端到端模型训练等方向开展算法研发，推动相关成果的工程化落地，支持量产项目推进。\n\n在逐际动力期间，我与 Huachen 紧密合作，负责具身模型全链路训练，涵盖数据工程、VLA 训练、奖励模型（Reward Model）训练、离线强化学习（Offline RL）与在线强化学习（Online RL）。我复现了 DYNA-1 的核心技术，形成了以我为第一作者的 ARM 工作，并通过 FluxVLA 开源相关实现。在叠毛巾任务中，折叠速度超过 DYNA-1 公开视频中的演示表现。\n\n我的工作贯通算法研究、数据、模型训练与工程部署，关注如何构建可靠、可落地的智能系统。如果你对我的工作感兴趣，欢迎交流研究、技术合作与职业机会。"
+      "en": "My current focus is full-stack algorithm research and development for embodied AI, spanning data, foundation-model pretraining, reinforcement learning, and deployment. I have seven years of experience developing autonomous-driving algorithms, spanning perception and prediction and the full workflow from data and model training to deployment. I lead algorithm development in PokeBot’s R&D Department III. I contribute to RoboAPI and work with Huazhe Xu on training data and pretraining for embodied foundation models.\n\nDuring my internship at TuSimple, I collaborated with Lue Fan, Feng Wang, and Naiyan Wang on 3D perception research and co-authored CTRL (ICCV 2023 Oral). I also contributed to an end-to-end closed-loop simulation project for autonomous driving. CTRL achieved SOTA on both the Waymo Open Dataset 3D Detection and 3D Tracking leaderboards in the 2023 paper’s offline evaluation, providing a high-accuracy approach to industrial 3D object auto-labeling.\n\nAt Horizon Robotics, I collaborated with Xuewu Lin on occupancy-based closed-loop simulation training for HSD and on algorithm development across stereo vision, occupancy-based generic obstacle detection, automated depth ground-truth annotation, world models, and end-to-end model training. My work connected research with engineering implementation and supported production programs.\n\nAt LimX Dynamics, I worked closely with Huachen and was responsible for the full training pipeline for embodied AI models, including data engineering, VLA training, reward model training, offline reinforcement learning, and online reinforcement learning. I reproduced DYNA-1’s core techniques and open-sourced the implementation through FluxVLA as part of ARM, on which I am first author. On towel folding, it achieved faster folding than the demonstrations in DYNA-1’s public videos.\n\nMy work connects algorithm research, data, model training, and deployment to build reliable intelligent systems. If my work interests you, I welcome conversations about research, technical collaboration, and career opportunities.",
+      "zh": "我目前专注于具身智能全栈算法研发，覆盖数据、具身大模型预训练、强化学习与工程部署。我拥有 7 年自动驾驶算法研发经验，覆盖感知与预测，并积累了从数据、模型训练到工程部署的完整研发经验。目前，我担任破壳机器人研发三部算法负责人，参与 RoboAPI 研发，并与许华哲合作开展具身基础模型的训练数据与预训练工作。\n\n在图森未来实习期间，我与范略、王峰、王乃岩合作开展三维感知研究，参与完成 CTRL（ICCV 2023 Oral），并参与了自动驾驶端到端闭环仿真项目。CTRL在 2023 年论文报告的 Waymo Open Dataset 3D 检测与跟踪离线评测中取得双任务 SOTA，为工业级三维目标自动化标注提供高精度算法方案。\n\n在地平线期间，我与林学武合作，参与 HSD 的 Occupancy 闭环仿真训练技术研发，并围绕双目视觉、Occupancy 通用障碍物检测、深度真值自动化标注、世界模型（World Model）及端到端模型训练等方向开展算法研发，推动相关成果的工程化落地，支持量产项目推进。\n\n在逐际动力期间，我与 Huachen 紧密合作，负责具身模型全链路训练，涵盖数据工程、VLA 训练、奖励模型（Reward Model）训练、离线强化学习（Offline RL）与在线强化学习（Online RL）。我复现了 DYNA-1 的核心技术，形成了以我为第一作者的 ARM 工作，并通过 FluxVLA 开源相关实现。在叠毛巾任务中，折叠速度超过 DYNA-1 公开视频中的演示表现。\n\n我的工作贯通算法研究、数据、模型训练与工程部署，关注如何构建可靠、可落地的智能系统。如果你对我的工作感兴趣，欢迎交流研究、技术合作与职业机会。"
     },
     "bio_links": [
       {
@@ -441,12 +441,12 @@
         "zh": "破壳机器人 PokeBot"
       },
       "role": {
-        "en": "Data Lead & Algorithm Expert",
-        "zh": "数据负责人 / 算法专家"
+        "en": "Algorithm Lead, R&D Department III",
+        "zh": "研发三部算法负责人"
       },
       "description": {
-        "en": "Contribute to RoboAPI development and lead data work and embodied foundation-model pretraining, collaborating with Huazhe Xu on research and development.",
-        "zh": "参与 RoboAPI 研发，负责数据与具身大模型预训练工作，并与许华哲共同开展研发。"
+        "en": "Contribute to RoboAPI and collaborate with Huazhe Xu on training data and pretraining for embodied foundation models.",
+        "zh": "参与 RoboAPI 研发，与许华哲合作开展具身基础模型的训练数据与预训练工作。"
       },
       "description_links": [
         {
